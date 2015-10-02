@@ -21,7 +21,7 @@ At this point there are not really a set of themes, just a set of individual pro
 
 See the https://github.com/WASdev/standards.jsr352.batch-spec/wiki/Priorities[Priorities] page for details on how to view the individual items proposed for 1.1. 
 
-==== Q. What are the basic platform and Java SE requirements proposed for the Batch 1.1 update?*
+==== Q. What are the basic platform and Java SE requirements proposed for the Batch 1.1 update?
 *A.* Working assumption is that Batch 1.1. will prereq Java 8.  (If it turns out we don't make use of any Java 8 constructs we can consider declaring only a Java 7 prereq).    As with the original JSR 352, this targets both the EE and SE environments.   As mentioned, the plans are for inclusion in the EE 8 platform.  There are no plans for inclusion in the JDK (SE platform).
 
 ==== Q. How can I contribute and participate?
