@@ -45,4 +45,4 @@ After that, see the https://java.net/projects/jbatch/pages/Priorities[Priorities
 
 * https://java.net/bugzilla/buglist.cgi?&product=jbatch&resolution=---[Spec issues bugzilla], the official tracker of issues, suggestions, proposals, raised against the specification and TCK
 
-* [https://www.jcp.org/en/jsr/detail?id=352[Official JSR 352 page] on the JCP website, which hosts the official specification PDF documents.  The latest https://jcp.org/aboutJava/communityprocess/mrel/jsr352/index.html[spec update] (1.0 Rev A) download page.
+* https://www.jcp.org/en/jsr/detail?id=352[Official JSR 352 page] on the JCP website, which hosts the official specification PDF documents.  The latest https://jcp.org/aboutJava/communityprocess/mrel/jsr352/index.html[spec update] (1.0 Rev A) download page.
