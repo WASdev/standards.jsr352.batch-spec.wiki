@@ -8,38 +8,34 @@ See https://java.net/projects/jbatch/pages/Priorities[Priorities] page for the 1
 
 == Q & A
 
-====Q. What is the nature of the specification update?
-*A.* This work is targeted as a Maintenance Release of JSR 352 (Java Batch 1.0), and we're assuming it will be named '''Batch 1.1'''.   We're targeting inclusion in the '''EE 8''' platform update (developed under https://www.jcp.org/en/jsr/detail?id=366[JSR 366]).   See https://java.net/projects/javaee-spec/pages/JCPProcesses[here] for more JCP process info.
+==== Q. What is the nature of the specification update?
+*A.* This work is targeted as a Maintenance Release of JSR 352 (Java Batch 1.0), and we're assuming it will be named *Batch 1.1*.   We're targeting inclusion in the *EE 8* platform update (developed under https://www.jcp.org/en/jsr/detail?id=366[JSR 366]).   See https://java.net/projects/javaee-spec/pages/JCPProcesses[here] for more JCP process info.
 
-===='''Q. When is the Batch 1.1 update roadmap / target date?'''
-<p/>
-'''A.''' 4Q2016.  This would give us some buffer ahead of the JSR 366 Final Release target date of 1H2017.
+==== Q. When is the Batch 1.1 update roadmap / target date?*
+*A.* 4Q2016.  This would give us some buffer ahead of the JSR 366 Final Release target date of 1H2017.
 
-===='''Q. What is the proposed content of the 1.1 update?'''
-<p/>
-'''A.'''  Evolving and clarifying CDI and DI integration, and a bunch of miscellaneous other things.
-<p/>
+==== Q. What is the proposed content of the 1.1 update?*
+*A.* Evolving and clarifying CDI and DI integration, and a bunch of miscellaneous other things.
+
 At this point there are not really a set of themes, just a set of individual proposed updates that more or less stand on their own.   One exception worth elaborating on probably is the effort to further evolve Batch & CDI integration, to expand a bit the common subset of DI-independent required behaviors, and to further clarify the requirements for CDI integration and the details of plugging in a DI other than CDI.
-<p/>
-See the [[Priorities]] page for details on how to view the individual items proposed for 1.1. 
 
-===='''Q. What are the basic platform and Java SE requirements proposed for the Batch 1.1 update?'''
-<p/>
-'''A.''' Working assumption is that Batch 1.1. will prereq Java 8.  (If it turns out we don't make use of any Java 8 constructs we can consider declaring only a Java 7 prereq).    As with the original JSR 352, this targets both the EE and SE environments.   As mentioned, the plans are for inclusion in the EE 8 platform.  There are no plans for inclusion in the JDK (SE platform).
+See the https://java.net/projects/jbatch/pages/Priorities[Priorities] page for details on how to view the individual items proposed for 1.1. 
 
-===='''Q. How can I contribute and participate?'''
-<p/>
-'''A. First''', the basics:
-# Create a '''java.net''' id and join the '''jbatch''' project by going [https://java.net/projects/jbatch/watch here] and clicking the ''Join Project'' button
-# Subscribe to the ''public'' mailing list [https://java.net/projects/jbatch/lists here].   This is the '''public@jbatch.java.net''' list, (not the ''issues'' list which gets bugzilla notification emails).
+==== Q. What are the basic platform and Java SE requirements proposed for the Batch 1.1 update?*
+*A.* Working assumption is that Batch 1.1. will prereq Java 8.  (If it turns out we don't make use of any Java 8 constructs we can consider declaring only a Java 7 prereq).    As with the original JSR 352, this targets both the EE and SE environments.   As mentioned, the plans are for inclusion in the EE 8 platform.  There are no plans for inclusion in the JDK (SE platform).
+
+==== Q. How can I contribute and participate?
+*A.* First, the basics:
+. Create a *java.net* id and join the *jbatch* project by going [https://java.net/projects/jbatch/watch here] and clicking the ''Join Project'' button
+# Subscribe to the ''public'' mailing list [https://java.net/projects/jbatch/lists here].   This is the *public@jbatch.java.net* list, (not the ''issues'' list which gets bugzilla notification emails).
 <p/>
 After that, see the [[Priorities]] page for more details.
 
 == JSR 352 Timeline (with links to spec download pages)
 
-* '''May 2013''' - [http://jcp.org/aboutJava/communityprocess/final/jsr352/index.html 1.0 Final Release] (included in EE 7)
-* '''Aug 2014''' - [https://jcp.org/aboutJava/communityprocess/mrel/jsr352/index.html 1.0 Rev A Maintenance Release]
-* '''4Q 2016 (target)''' - 1.1 Maintenance Release  (target for inclusion in EE 8)
+* *May 2013* - [http://jcp.org/aboutJava/communityprocess/final/jsr352/index.html 1.0 Final Release] (included in EE 7)
+* *Aug 2014* - [https://jcp.org/aboutJava/communityprocess/mrel/jsr352/index.html 1.0 Rev A Maintenance Release]
+* *4Q 2016 (target)* - 1.1 Maintenance Release  (target for inclusion in EE 8)
 
 == What's What - Key Links
 * [[Priorities| Batch 1.1 work]], priorities, etc.
@@ -51,4 +47,3 @@ After that, see the [[Priorities]] page for more details.
 * [https://java.net/bugzilla/buglist.cgi?&product=jbatch&resolution=--- Spec issues bugzilla], the official tracker of issues, suggestions, proposals, raised against the specification and TCK
 
 * Official [https://www.jcp.org/en/jsr/detail?id=352 JSR 352 page] on the JCP website, which hosts the official specification PDF documents.  The latest [https://jcp.org/aboutJava/communityprocess/mrel/jsr352/index.html spec update] (1.0 Rev A) download page.
-
