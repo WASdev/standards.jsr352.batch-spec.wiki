@@ -32,6 +32,9 @@ See the https://github.com/WASdev/standards.jsr352.batch-spec/wiki/Priorities[Pr
 
 After that, see the https://github.com/WASdev/standards.jsr352.batch-spec/wiki/Priorities[Priorities] page for more details.
 
+==== Q. How can I open a new spec issue
+*A.* Join the project, (as described in the previous question's answer).  Then follow https://github.com/WASdev/standards.jsr352.batch-spec/wiki/OpenNewSpecIssue[these instructions].
+
 == JSR 352 Timeline (with links to spec download pages)
 
 * *May 2013* - http://jcp.org/aboutJava/communityprocess/final/jsr352/index.html[1.0 Final Release] included in EE 7.
