@@ -1,17 +1,51 @@
 = Priorities For 1.1 (and otherwise)
 
-# <<CDI,Batch + CDI integration>>
+* <<Batch and CDI Integration>>
+* <<Proposals for 1.1>>
+* <<TCK Coverage Needed>>
+* <<Other TCK Enhancements>>  
+* <<Specification Document Format>>  - 
 
-== More Detail
-=== Batch + CDI integration
+=== Batch and CDI Integration
 For a couple starting points into this discussion, see: 
 * Various _public_ ML discussions, e.g. https://java.net/projects/jbatch/lists/public/archive/2015-09/message/30[this post] and some recent ones before.
 * Some ideas and proposals in this https://java.net/projects/jbatch/downloads/download/CDIandBatchIntegrationIdeas.odt[document].
 * Some more history in this https://java.net/bugzilla/show_bug.cgi?id=5416[spec issue]
 
+=== Proposals for 1.1
+Every Other 1.1 item - suggestion, proposal, idea, etc.
+
+In bugzilla, the *SPEC* component will be used to hold all spec issues:
+* clarifications
+* corrections
+* brand new ideas
+* elaborations
+
+You get the picture.
+
+Use  https://java.net/bugzilla/buglist.cgi?&product=jbatch&resolution=---&component=SPEC[this Bugzilla query] to see the unresolved items.
+
+A goal is to get the TCK documentation (in the form of contributor's guides, etc.) to the point where people could reasonably be asked to contribute a TCK test along with a new spec issue (or at the least some portion of the test).
+
+=== TCK Coverage Needed
+==== (TCK Coverage gaps, e.g. updates in the 1.0 Rev A spec update not adequately tested)
+In bugzilla, the *TCK* component will hold spec issues that still need enforcement added in TCK.
+
+After a spec issue is agreed upon and documented its *component* field will be changed to *TCK* reflecting the need to still add a test in the TCK.
+
+The RI may still need updating as well.   We won't try to track RI compliance in bugzilla, we'll use the https://github.com/WASdev/standards.jsr352.jbatch/issues[RI issues] if needed but otherwise assume the RI is always passing the latest TCK.
+
+Here is a https://java.net/bugzilla/buglist.cgi?component=TCK&product=jbatch&resolution=---[query] for unresolved issues in the TCK component (i.e. resolved spec issues requiring TCK updates).
+
+*Note:* This probably isn't the ideal workflow for a spec issue, but since we have this coverage gap, it's worth noting along with the spec issues that are being tracked.
+
+=== Other TCK Enhancements
+==== (E.g. better Maven integration, test artifact organization, documentation, other ideas like standalone EE TCK)
+See the https://github.com/WASdev/standards.jsr352.tck[TCK project] on GitHub.  These will eventually be described in more detail on the Wiki at the GitHub  project. The [https://github.com/WASdev/standards.jsr352.tck/issues issues page] should also be one starting point. 
 
 === Specification Document Format
-[[CDI]]The effort to rewrite the spec in AsciiDoc is captured in the  https://github.com/WASdev/standards.jsr352.tck[TCK project] currently at the  https://github.com/WASdev/standards.jsr352.tck/tree/master/specification[specification] subdirectory off of the root level.
+==== (E.g. attempt to publish in AsciiDoc)
+The effort to rewrite the spec in AsciiDoc is captured in the  https://github.com/WASdev/standards.jsr352.tck[TCK project] currently at the  https://github.com/WASdev/standards.jsr352.tck/tree/master/specification[specification] subdirectory off of the root level.
 
 Some issues are listed there.
 
