@@ -4,7 +4,7 @@ Welcome to the official Wiki for the Java Batch specification!  This is the auth
 
 = Sep. 1st, 2015 - Announcement -  Work on Batch 1.1 has begun!
 
-See https://java.net/projects/jbatch/pages/Priorities[Priorities] page for the 1.1 project priorities and tasks, etc.
+See https://github.com/WASdev/standards.jsr352.batch-spec/wiki/Priorities[Priorities] page for the 1.1 project priorities and tasks, etc.
 
 == Q & A
 
@@ -19,7 +19,7 @@ See https://java.net/projects/jbatch/pages/Priorities[Priorities] page for the 1
 
 At this point there are not really a set of themes, just a set of individual proposed updates that more or less stand on their own.   One exception worth elaborating on probably is the effort to further evolve Batch & CDI integration, to expand a bit the common subset of DI-independent required behaviors, and to further clarify the requirements for CDI integration and the details of plugging in a DI other than CDI.
 
-See the https://java.net/projects/jbatch/pages/Priorities[Priorities] page for details on how to view the individual items proposed for 1.1. 
+See the https://github.com/WASdev/standards.jsr352.batch-spec/wiki/Priorities[Priorities] page for details on how to view the individual items proposed for 1.1. 
 
 ==== Q. What are the basic platform and Java SE requirements proposed for the Batch 1.1 update?*
 *A.* Working assumption is that Batch 1.1. will prereq Java 8.  (If it turns out we don't make use of any Java 8 constructs we can consider declaring only a Java 7 prereq).    As with the original JSR 352, this targets both the EE and SE environments.   As mentioned, the plans are for inclusion in the EE 8 platform.  There are no plans for inclusion in the JDK (SE platform).
@@ -30,7 +30,7 @@ See the https://java.net/projects/jbatch/pages/Priorities[Priorities] page for d
 . Create a *java.net* id and join the *jbatch* project by going https://java.net/projects/jbatch/watch[here] and clicking the _Join Project_ button
 . Subscribe to the _public_ mailing list https://java.net/projects/jbatch/lists[here].   This is the _public@jbatch.java.net_ list, (not the _issues_ list used to get auto-notified of bugzilla updates).
 
-After that, see the https://java.net/projects/jbatch/pages/Priorities[Priorities] page for more details.
+After that, see the https://github.com/WASdev/standards.jsr352.batch-spec/wiki/Priorities[Priorities] page for more details.
 
 == JSR 352 Timeline (with links to spec download pages)
 
@@ -39,7 +39,7 @@ After that, see the https://java.net/projects/jbatch/pages/Priorities[Priorities
 * *4Q 2016 (target)* - 1.1 Maintenance Release  (target for inclusion in EE 8)
 
 == What's What - Key Links
-* https://java.net/projects/jbatch/pages/Priorities[Batch 1.1 work], priorities, etc.
+* https://github.com/WASdev/standards.jsr352.batch-spec/wiki/Priorities[Batch 1.1 work], priorities, etc.
 * https://github.com/WASdev/standards.jsr352.jbatch[Reference Implementation project (RI)] - sometimes known as _jbatch_
 
 * https://github.com/WASdev/standards.jsr352.tck[TCK project]
