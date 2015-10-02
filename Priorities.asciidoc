@@ -3,10 +3,8 @@
 # <<CDI,Batch + CDI integration>>
 
 == More Detail
-
-[[CDI]]
 === Batch + CDI integration
-For a couple starting points into this discussion, see: 
+[[CDI]]For a couple starting points into this discussion, see: 
 * Various _public_ ML discussions, e.g. https://java.net/projects/jbatch/lists/public/archive/2015-09/message/30[this post] and some recent ones before.
 * Some ideas and proposals in this https://java.net/projects/jbatch/downloads/download/CDIandBatchIntegrationIdeas.odt[document].
 * Some more history in this https://java.net/bugzilla/show_bug.cgi?id=5416[spec issue]
