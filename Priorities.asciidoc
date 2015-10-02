@@ -14,9 +14,10 @@ For a couple starting points into this discussion, see:
 * Some more history in this https://java.net/bugzilla/show_bug.cgi?id=5416[spec issue]
 
 === Proposals for Spec Updates
-Every Other 1.1 item - suggestion, proposal, idea, etc.
+==== (Every Other 1.1 item - suggestion, proposal, idea, etc.)
 
 In bugzilla, the *SPEC* component will be used to hold all spec issues:
+
 * clarifications
 * corrections
 * brand new ideas
