@@ -5,6 +5,7 @@
 * <<TCK Coverage Needed>>
 * <<Other TCK Enhancements>>  
 * <<Specification Document Format>>
+* To https://github.com/WASdev/standards.jsr352.batch-spec/wiki/OpenNewSpecIssue[open your own new issue]
 
 === Batch and CDI Integration
 For a couple starting points into this discussion, see: 
@@ -28,6 +29,8 @@ You get the picture.
 Use  https://java.net/bugzilla/buglist.cgi?&product=jbatch&resolution=---&component=SPEC[this Bugzilla query] to see the unresolved items.
 
 A goal is to get the TCK documentation (in the form of contributor's guides, etc.) to the point where people could reasonably be asked to contribute a TCK test along with a new spec issue (or at the least some portion of the test).
+
+To open your own new issue, click https://github.com/WASdev/standards.jsr352.batch-spec/wiki/OpenNewSpecIssue[here].
 
 === TCK Coverage Needed
 ==== (TCK Coverage gaps, e.g. updates in the 1.0 Rev A spec update not adequately tested)
