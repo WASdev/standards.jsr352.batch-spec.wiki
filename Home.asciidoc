@@ -28,7 +28,7 @@ See the https://java.net/projects/jbatch/pages/Priorities[Priorities] page for d
 *A.* First, the basics:
 . Create a *java.net* id and join the *jbatch* project by going https://java.net/projects/jbatch/watch[here] and clicking the _Join Project_ button
 . Subscribe to the _public_ mailing list https://java.net/projects/jbatch/lists[here].   This is the _public@jbatch.java.net_ list, (not the _issues_ list used to get auto-notified of bugzilla updates).
-<p/>
+
 After that, see the https://java.net/projects/jbatch/pages/Priorities[Priorities] page for more details.
 
 == JSR 352 Timeline (with links to spec download pages)
