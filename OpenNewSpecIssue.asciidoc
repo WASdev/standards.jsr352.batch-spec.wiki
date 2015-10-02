@@ -1,0 +1,6 @@
+To open a new spec issue:
+
+. Join the project (see instructions https://github.com/WASdev/standards.jsr352.batch-spec/wiki#q-how-can-i-contribute-and-participate[here]).
+. Open a bugzilla bug:
+.. Go https://java.net/bugzilla/enter_bug.cgi?product=jbatch[here]
+.. Select *SPEC* for the _Component_ field in the drop-down and write up your summary and Description. (The rest of the fields are unimportant).
