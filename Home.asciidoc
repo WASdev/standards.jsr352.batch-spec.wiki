@@ -11,10 +11,10 @@ See https://github.com/WASdev/standards.jsr352.batch-spec/wiki/Priorities[Priori
 ==== Q. What is the nature of the specification update?
 *A.* This work is targeted as a Maintenance Release of JSR 352 (Java Batch 1.0), and we're assuming it will be named *Batch 1.1*.   We're targeting inclusion in the *EE 8* platform update (developed under https://www.jcp.org/en/jsr/detail?id=366[JSR 366]).   See https://java.net/projects/javaee-spec/pages/JCPProcesses[here] for more JCP process info.
 
-==== Q. When is the Batch 1.1 update roadmap / target date?*
+==== Q. When is the Batch 1.1 update roadmap / target date?
 *A.* 4Q2016.  This would give us some buffer ahead of the JSR 366 Final Release target date of 1H2017.
 
-==== Q. What is the proposed content of the 1.1 update?*
+==== Q. What is the proposed content of the 1.1 update?
 *A.* Evolving and clarifying CDI and DI integration, and a bunch of miscellaneous other things.
 
 At this point there are not really a set of themes, just a set of individual proposed updates that more or less stand on their own.   One exception worth elaborating on probably is the effort to further evolve Batch & CDI integration, to expand a bit the common subset of DI-independent required behaviors, and to further clarify the requirements for CDI integration and the details of plugging in a DI other than CDI.
