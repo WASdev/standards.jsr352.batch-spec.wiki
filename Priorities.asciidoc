@@ -50,7 +50,7 @@ See the https://github.com/WASdev/standards.jsr352.tck[TCK project] on GitHub.  
 
 === Specification Document Format
 ==== (E.g. attempt to publish in AsciiDoc)
-The effort to rewrite the spec in AsciiDoc is captured in the  https://github.com/WASdev/standards.jsr352.tck[TCK project] currently at the  https://github.com/WASdev/standards.jsr352.tck/tree/master/specification[specification] subdirectory off of the root level.
+The effort to rewrite the spec in AsciiDoc is captured in this *standards.jsr352.batch-spec* repo at the  https://github.com/WASdev/standards.jsr352.batch-spec/tree/master/specification[specification] subdirectory off of the root level.
 
 Some issues are listed there.
 
