@@ -35,6 +35,9 @@ After that, see the https://github.com/WASdev/standards.jsr352.batch-spec/wiki/P
 ==== Q. How can I open a new spec issue
 *A.* Join the project, (as described in the previous question's answer).  Then follow https://github.com/WASdev/standards.jsr352.batch-spec/wiki/OpenNewSpecIssue[these instructions].
 
+==== Q. Who makes up the Expert Group?  Can I join the Expert Group?
+*A.* As a Maintenance Release on top of the original JSR 352 (Java Batch 1.0), there is no Expert Group at this stage in the JCP process.   So contributions can best be done by joining the mailing list, etc., as mentioned above.
+
 == JSR 352 Timeline (with links to spec download pages)
 
 * *May 2013* - http://jcp.org/aboutJava/communityprocess/final/jsr352/index.html[1.0 Final Release] included in EE 7.
