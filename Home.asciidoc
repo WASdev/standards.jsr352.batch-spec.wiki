@@ -1,6 +1,6 @@
-= Java Batch Wiki =
+= Java Batch Specification Wiki =
 
-Welcome to the Java Batch Wiki!  This Wiki is the authoritative source for the latest information on _JSR 352 - Batch Applications for the Java Platform_.
+Welcome to the official Wiki for the Java Batch specification!  This is the authoritative source for the latest information on *JSR 352 - Batch Applications for the Java Platform*.
 
 = Sep. 1st, 2015 - Announcement -  Work on Batch 1.1 has begun!
 
@@ -26,24 +26,23 @@ See the https://java.net/projects/jbatch/pages/Priorities[Priorities] page for d
 
 ==== Q. How can I contribute and participate?
 *A.* First, the basics:
-. Create a *java.net* id and join the *jbatch* project by going [https://java.net/projects/jbatch/watch here] and clicking the ''Join Project'' button
-# Subscribe to the ''public'' mailing list [https://java.net/projects/jbatch/lists here].   This is the *public@jbatch.java.net* list, (not the ''issues'' list which gets bugzilla notification emails).
+. Create a *java.net* id and join the *jbatch* project by going https://java.net/projects/jbatch/watch[here] and clicking the _Join Project_ button
+. Subscribe to the _public_ mailing list https://java.net/projects/jbatch/lists[here].   This is the _public@jbatch.java.net_ list, (not the _issues_ list used to get auto-notified of bugzilla updates).
 <p/>
-After that, see the [[Priorities]] page for more details.
+After that, see the https://java.net/projects/jbatch/pages/Priorities[Priorities] page for more details.
 
 == JSR 352 Timeline (with links to spec download pages)
 
-* *May 2013* - [http://jcp.org/aboutJava/communityprocess/final/jsr352/index.html 1.0 Final Release] (included in EE 7)
-* *Aug 2014* - [https://jcp.org/aboutJava/communityprocess/mrel/jsr352/index.html 1.0 Rev A Maintenance Release]
+* *May 2013* - http://jcp.org/aboutJava/communityprocess/final/jsr352/index.html[1.0 Final Release] included in EE 7.
+* *Aug 2014* - https://jcp.org/aboutJava/communityprocess/mrel/jsr352/index.html[1.0 Rev A Maintenance Release]
 * *4Q 2016 (target)* - 1.1 Maintenance Release  (target for inclusion in EE 8)
 
 == What's What - Key Links
-* [[Priorities| Batch 1.1 work]], priorities, etc.
+* https://java.net/projects/jbatch/pages/Priorities[Batch 1.1 work], priorities, etc.
+* https://github.com/WASdev/standards.jsr352.jbatch[Reference Implementation project (RI)] - sometimes known as _jbatch_
 
-* [https://github.com/WASdev/standards.jsr352.jbatch Reference Implementation project (RI)] - sometimes known as ''jbatch''  
+* https://github.com/WASdev/standards.jsr352.tck[TCK project]
 
-* [https://github.com/WASdev/standards.jsr352.tck TCK project]
+* https://java.net/bugzilla/buglist.cgi?&product=jbatch&resolution=---[Spec issues bugzilla], the official tracker of issues, suggestions, proposals, raised against the specification and TCK
 
-* [https://java.net/bugzilla/buglist.cgi?&product=jbatch&resolution=--- Spec issues bugzilla], the official tracker of issues, suggestions, proposals, raised against the specification and TCK
-
-* Official [https://www.jcp.org/en/jsr/detail?id=352 JSR 352 page] on the JCP website, which hosts the official specification PDF documents.  The latest [https://jcp.org/aboutJava/communityprocess/mrel/jsr352/index.html spec update] (1.0 Rev A) download page.
+* [https://www.jcp.org/en/jsr/detail?id=352[Official JSR 352 page] on the JCP website, which hosts the official specification PDF documents.  The latest https://jcp.org/aboutJava/communityprocess/mrel/jsr352/index.html[spec update] (1.0 Rev A) download page.
