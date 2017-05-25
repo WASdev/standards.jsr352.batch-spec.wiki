@@ -44,7 +44,7 @@ After that, see the https://github.com/WASdev/standards.jsr352.batch-spec/wiki/P
 
 * *May 2013* - http://jcp.org/aboutJava/communityprocess/final/jsr352/index.html[1.0 Final Release] included in EE 7.
 * *Aug 2014* - https://jcp.org/aboutJava/communityprocess/mrel/jsr352/index.html[1.0 Rev A Maintenance Release]
-* *4Q 2016 (target)* - 1.1 Maintenance Release  (target for inclusion in EE 8)
+* ? * - 1.1 Maintenance Release  (target for inclusion in EE 9)
 
 == What's What - Key Links
 * https://github.com/WASdev/standards.jsr352.batch-spec/wiki/Priorities[Batch 1.1 work], priorities, etc.
